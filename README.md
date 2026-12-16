@@ -9,7 +9,7 @@ Byte-scan top-10 word counting in Node, standard library only, no network. Reads
 ## Run it
 
 ```sh
-node main.mjs < sample.txt
+node main.ts < sample.txt
 ```
 
 ---
